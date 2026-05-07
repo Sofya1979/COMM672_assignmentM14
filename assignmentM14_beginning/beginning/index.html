@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Purrfect Vibes</title>
+    <!-- Bootstrap CSS -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!--Navbar-->
+     <!-- <a href="#"><img src="images/logo.png" class="logo"></a> -->
+    <!-- <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Community</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>  -->
+    <nav class="navbar sticky-top navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"><img src="images/logo.png" class="logo" alt="Purrfect Vibes Logo"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="care.html">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="community.html">Community</a>
+                    </li>
+                    <li class="nav-item">
+                        <!-- <a class="btn btn-primary" data-bs-toggle="offcanvas" href="#offcanvasContact" role="button" aria-controls="offcanvasContact">Contact</a> -->
+                        <button class="btn btn-primary" type="button" id = "contactBtn" data-bs-toggle="offcanvas" data-bs-target="#contactFormOffcanvas" aria-controls="contactFormOffcanvas">
+  Contact
+</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+<!-- Slideshow (Carousel) -->
+ <section>
+        <div id="heroSlider" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active" data-bs-interval="2000">
+                    <img src="images/hero-1.jpg" class="d-block w-100" alt="Hero 1">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Welcome to Purrfect Vibes!</h5>
+                        <p>Discover a haven for cat lovers, where we share everything you need to care for and celebrate your feline companions.</p>
+                    </div>
+                </div>
+                <div class="carousel-item" data-bs-interval="2000">
+                    <img src="images/hero-2.jpg" class="d-block w-100" alt="Hero 2">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Welcome to Purrfect Vibes!</h5>
+                        <p>Discover a haven for cat lovers, where we share everything you need to care for and celebrate your feline companions.</p>
+                    </div>
+                </div>
+                <div class="carousel-item" data-bs-interval="2000">
+                <img src="images/hero-3.jpg" class="d-block w-100" alt="Hero 3">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Welcome to Purrfect Vibes!</h5>
+                    <p>Discover a haven for cat lovers, where we share everything you need to care for and celebrate your feline companions.</p>
+                </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+            </div>
+
+ </section>
+ <!--Cards Section -->
+    <div class="container py-5">
+        
+        <h2 class="text-center mb-4">Our Features</h2>
+        <div class="row">
+            <!-- Card 1 -->
+             <!-- <div class="col-4"> -->
+                <div class="col-12 col-md-4 mb-3">
+                <div class="card">
+                     <img src="images/cat-care.jpg"  class="card-img-top" alt="Cat Care">
+                    <div class="card-body">
+                        <h5 class="card-title">Cat Care Essential</h5>
+                        <a class="btn btn-primary" data-bs-toggle="collapse" href="#hero1" role="button" aria-expanded="false" aria-controls="hero1">
+                            Read More
+                        </a>
+                        <div class="collapse" id="hero1">
+                            <div class="card card-body">
+                               Explore a wealth of resources on feline care, behavior, and wellness to ensure your cat leads a happy, healthy life.
+                            </div>
+                    </div>
+                    </div>
+                    </div>
+             </div>
+            <!-- Card 2 -->
+             <!-- <div class="col-4"> -->
+                <div class="col-12 col-md-4 mb-3">
+                <div class="card">
+                    <img src="images/cat-quizzes.jpg" class="card-img-top" alt="Cat Quizzes">
+                    <div class="card-body">
+                        <h5 class="card-title">Purr-sonality Quizzes</h5>
+                        <a class="btn btn-primary" data-bs-toggle="collapse" href="#hero2" role="button" aria-expanded="false" aria-controls="hero2">
+                            Read More
+                        </a>
+                        <div class="collapse" id="hero2">
+                            <div class="card card-body">
+                               Take our fun quizzes to find out which cat breed matches your personality. Discover unique facts and learn about different cat breeds!
+                            </div>
+                    </div>
+                    </div>
+                    </div>
+             </div>
+            <!-- Card 3 -->
+             <!-- <div class="col-4"> -->
+                <div class="col-12 col-md-4 mb-3">
+                <div class="card">
+                    <img src="images/cat-community.jpg" class="card-img-top" alt="Cat Community">
+                    <div class="card-body">
+                        <h5 class="card-title">Interactive Community</h5>
+                        <a class="btn btn-primary" data-bs-toggle="collapse" href="#hero3" role="button" aria-expanded="false" aria-controls="hero3">
+                            Read More
+                        </a>
+                        <div class="collapse" id="hero3">
+                            <div class="card card-body">
+                                Join our community of cat lovers. Participate in fun contests and engage with other cat enthusiasts. Share your experiences and learn from experts!
+                            </div>
+                    </div>
+                    </div>
+             </div>
+        </div>
+    </div>
+    
+    </div>
+<div class="container py-5">
+    <div class="newcontainer py-5">
+        <h2 class="text-center mb-4">Cat Owner Testimonials</h2>
+    </div>
+        <!-- Nav tabs -->
+        <ul class="nav nav-tabs" id="myTab" role="tablist">
+        <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="essentials1-tab" data-bs-toggle="tab" data-bs-target="#essentials1" type="button" role="tab" aria-controls="essentials1" aria-selected="true">Felicity Meowser</button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link" id="profile-tab" data-bs-toggle="tab" data-bs-target="#profile" type="button" role="tab" aria-controls="profile" aria-selected="false">Whiskers Wilson</button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link" id="messages-tab" data-bs-toggle="tab" data-bs-target="#messages" type="button" role="tab" aria-controls="messages" aria-selected="false">Paws Perkins</button>
+        </li>
+        </ul>
+
+     <!-- Tab panes -->
+        <div class="tab-content">
+        <div class="tab-pane active" id="essentials1" role="tabpanel" aria-labelledby="essentials1-tab" tabindex="0">
+            <p class="p-4">Purrfect Vibes has transformed the way I care for my cat. Their tips and resources have been a game-changer for me and my tabby, Luna!</p>
+        <p><strong>- Felicity Meowser</strong><br>Cat Mom Extraordinaire</p>
+        </div>
+        <div class="tab-pane" id="profile" role="tabpanel" aria-labelledby="profile-tab" tabindex="0">
+            <p class="p-4">The quizzes are so much fun, and I've learned so much from the blog posts. Purrfect Vibes is my daily dose of feline joy!</p>
+            <p><strong>- Whiskers Wilson</strong><br>Proud Owner of Mittens</p>
+        </div>
+        <div class="tab-pane" id="messages" role="tabpanel" aria-labelledby="messages-tab" tabindex="0">
+            <p class="p-4">Thanks to Purrfect Vibes, I found the perfect toys for my kitten. She's never been happier!</p>
+            <p><strong>- Paws Perkins</strong><br>First-Time Cat Owner</p>
+        </div>
+        </div>
+    </div>
+    
+
+<!-- Contact Section -->
+<section id="contact">
+    <div>
+        <h2>Contact Us</h2>
+        <p>Purrfect Vibes<br>
+        123 Whisker Lane<br>
+        Catopia City, CA 90210<br>
+        Tel. (800) PURR-VIBES (800-787-7842)</p>
+    </div>
+   
+</section>
+
+<!-- Footer -->
+<!-- <footer>
+         <div> 
+            <div class="container text-center pb-3">
+           
+            <a href="#" class="text-white mx-3"><img src="images/facebook.svg" alt="Facebook" width="30"></a>
+            <a href="#" class="text-white mx-3"><img src="images/instagram.svg" alt="Instagram" width="30"></a>
+            <a href="#" class="text-white mx-3"><img src="images/youtube.svg" alt="YouTube" width="30"></a>
+        </div>
+       <div class="mycontainer"
+        <p>&copy; 2025 Purrfect Vibes | All Rights Reserved</p>
+    </div>
+      </div>
+    </div> -->
+<!-- </footer> -->
+ <footer class=".fixed-bottom bg-white text-black py-4"> <!-- Added bg-dark and padding -->
+  <div class="container text-center">
+    <div class="mb-3"> <!-- Wrapper for spacing -->
+      <a href="#" class="text-white mx-3">
+        <img src="images/facebook.svg" alt="Facebook" width="30" height="30">
+      </a>
+      <a href="#" class="text-white mx-3">
+        <img src="images/instagram.svg" alt="Instagram" width="30" height="30">
+      </a>
+      <a href="#" class="text-white mx-3">
+        <img src="images/youtube.svg" alt="YouTube" width="30" height="30">
+      </a>
+    </div>
+    <p class="mb-0">&copy; 2025 Purrfect Vibes | All Rights Reserved</p>
+  </div>
+</footer>
+
+
+
+<!-- Off-Canvas Form -->
+<div>
+<!-- <div class="offcanvas offcanvas-end" tabindex="-1" id="contactFormOffcanvas" aria-labelledby="contactFormLabel"> -->
+ <div class="offcanvas offcanvas-end" tabindex="-1" id="contactFormOffcanvas" aria-labelledby="contactFormLabel" role="dialog" aria-modal="true">
+    <div class="offcanvas-header">
+    <h5 id="contactFormLabel">Contact Us</h5>
+    <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+    <form id="contactUsForm">
+      <div class="mb-3">
+        <label for="userName" class="form-label"> Name</label>
+        <input type="text" class="form-control" id="userName" placeholder="Your Name" required>
+      </div>
+      <div class="mb-3">
+        <label for="userEmail" class="form-label">Email address</label>
+        <input type="email" class="form-control" id="userEmail" placeholder="Your Email" required>
+      </div>
+      <div class="mb-3">
+        <label for="message" class="form-label">Message</label>
+        <textarea class="form-control" id="message" rows="4"  placeholder="Your Message" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary w-100">Send Message</button>
+    </form>
+  </div>
+</div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
